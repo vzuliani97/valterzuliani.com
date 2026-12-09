@@ -50,7 +50,7 @@ $(".carousel").forEach(function(c){var t=c.querySelector(".track"),d=$(".dot",c)
 var calm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
 function shown(n){return !!(n.offsetWidth||n.offsetHeight)}
 /* hero deck */
-var names={yamesi:"Yamesi Core",nekobet:"NekoBet",opscircuit:"OpsCircuit"};
+var names={yamesi:"Yamesi Core",nekobet:"NekoBet",opscircuit:"OpsCircuit",ceg:"Cloud Event Gateway"};
 $(".hero-shots").forEach(function(h){var im=$("img",h);if(im.length<2){return}
  var order=im.map(function(x,i){return i}).reverse(),cap=d.createElement("div"),nm=d.createElement("span"),tk=d.createElement("span"),hold=false;
  cap.className="deck-cap";tk.className="deck-ticks";im.forEach(function(){tk.appendChild(d.createElement("i"))});cap.appendChild(nm);cap.appendChild(tk);
